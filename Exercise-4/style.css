@@ -1,0 +1,271 @@
+/* RESET & BASE STYLES */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url("background.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    padding: 35px 45px;
+    font-family: Arial, sans-serif;
+}
+
+/* TITLE */
+.title {
+    text-align: center;
+    color: #ffffff;
+    margin-bottom: 35px;
+}
+
+    .title h1 {
+        font-size: 32px;
+        font-weight: 700;
+    }
+
+    .title p {
+        font-size: 16px;
+        margin-top: 5px;
+        font-weight: 600;
+    }
+
+/* MEMBER GRID */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px 18px;
+    max-width: 1050px;
+    margin: 0 auto;
+}
+
+/* MEMBER CARD */
+.member {
+    background: #1f6df5;
+    border: 1px solid #ffffff;
+    border-radius: 16px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+
+    .member img {
+        width: 100%;
+        height: 170px;
+        object-fit: cover;
+        display: block;
+    }
+
+.member-info {
+    padding: 14px 15px 16px;
+}
+
+.member .name {
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 8px;
+}
+
+.member .info {
+    color: #ffffff;
+    font-size: 12px;
+    line-height: 1.5;
+    margin-top: 3px;
+}
+
+/* FORM CONTAINERS */
+.form-container,
+.add-member-container {
+    max-width: 600px;
+    margin: 0 auto;
+    background: rgba(31, 109, 245, 0.9);
+    padding: 25px;
+    border-radius: 16px;
+    color: #ffffff;
+    border: 1px solid #ffffff;
+}
+
+.add-member-container {
+    margin-top: 40px;
+    background: rgba(31, 109, 245, 0.95);
+}
+
+    .add-member-container h2 {
+        text-align: center;
+        margin-bottom: 20px;
+        font-size: 20px;
+    }
+
+/* FORM FIELDS */
+.form-group {
+    margin-bottom: 15px;
+}
+
+.add-member-container .form-group {
+    margin-bottom: 12px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.add-member-container .form-group label {
+    font-size: 13px;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+}
+
+.add-member-container .form-group input {
+    padding: 9px;
+}
+
+/* BUTTONS */
+.submit-btn {
+    width: 100%;
+    background-color: #ffffff;
+    color: #1f6df5;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.add-member-container .submit-btn {
+    font-size: 15px;
+    margin-top: 10px;
+}
+
+.submit-btn:hover {
+    background-color: #e0e0e0;
+}
+
+/* RESPONSIVE DESIGN */
+/* TABLET */
+@media (max-width: 900px) {
+    body {
+        padding: 30px 25px;
+    }
+
+    .grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* PHONE */
+@media (max-width: 600px) {
+    body {
+        padding: 25px 15px;
+    }
+
+    .title h1 {
+        font-size: 25px;
+    }
+
+    .title p {
+        font-size: 13px;
+    }
+
+    .grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .member img {
+        height: 220px;
+    }
+}
+/* Delete Button Styling */
+.delete-form {
+    margin-top: 10px;
+}
+
+.delete-btn {
+    width: 100%;
+    background-color: #ff4d4d;
+    color: #ffffff;
+    border: none;
+    padding: 8px;
+    border-radius: 6px;
+    font-weight: bold;
+    font-size: 12px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+    .delete-btn:hover {
+        background-color: #cc0000;
+    }
+
+/* Form Container Styling */
+.add-member-container {
+    max-width: 600px;
+    margin: 40px auto 0;
+    background: rgba(31, 109, 245, 0.95);
+    padding: 25px;
+    border-radius: 16px;
+    color: #ffffff;
+    border: 1px solid #ffffff;
+}
+
+    .add-member-container h2 {
+        text-align: center;
+        margin-bottom: 20px;
+        font-size: 20px;
+    }
+
+.form-group {
+    margin-bottom: 12px;
+}
+
+    .form-group label {
+        display: block;
+        margin-bottom: 5px;
+        font-weight: bold;
+        font-size: 13px;
+    }
+
+    .form-group input {
+        width: 100%;
+        padding: 9px;
+        border-radius: 8px;
+        border: 1px solid #ccc;
+        font-size: 14px;
+    }
+
+.submit-btn {
+    width: 100%;
+    background-color: #ffffff;
+    color: #1f6df5;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 15px;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: 0.3s;
+}
+
+    .submit-btn:hover {
+        background-color: #e0e0e0;
+    }
